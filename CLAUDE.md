@@ -20,7 +20,8 @@
 
 ## Safari
 
-- `@extport/wxt` automatically resolves `__MSG_*__` `manifest.name`, registers `.lproj` bundles matching `public/_locales`, generates localized `InfoPlist.strings`, and installs the 36-language Safari setup guide.
+- Safari overrides `manifest.name = 'Pangu Spacing'` because the default English `__MSG_extension_name__` (`Pangu Spacing (Unofficial)`) contains parentheses, which iOS App Store Connect rejects in `CFBundleExecutable`.
+- `@extport/wxt` registers `.lproj` bundles matching `public/_locales` and installs the 36-language Safari setup guide automatically.
 
 ## Tests
 

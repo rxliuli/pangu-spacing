@@ -69,6 +69,9 @@ export default defineConfig({
       manifest.author = 'rxliuli'
     }
     if (env.browser === 'safari') {
+      // iOS App Store Connect rejects `CFBundleExecutable` values containing `( )`
+      // (present in our default English `__MSG_extension_name__`: "Pangu Spacing (Unofficial)").
+      manifest.name = 'Pangu Spacing'
       // Safari templates monochrome toolbar icons by alpha channel, so an opaque rounded-rect icon would render as a solid block; keep transparent silhouettes for Safari's action.
       manifest.action = {
         ...manifest.action,
