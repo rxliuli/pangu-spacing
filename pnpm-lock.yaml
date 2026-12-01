@@ -216,8 +216,8 @@ importers:
         version: 10.1.0
     devDependencies:
       '@extport/wxt':
-        specifier: ^0.0.16
-        version: 0.0.16(@extport/sdk@0.0.12(react@19.3.1))(wxt@0.21.5(rollup@4.57.1)(typescript@7.0.2)(vite@8.0.10(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.6.1)))
+        specifier: ^0.0.17
+        version: 0.0.17(@extport/sdk@0.0.12(react@19.3.1))(wxt@0.21.5(rollup@4.57.1)(typescript@7.0.2)(vite@8.0.10(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.6.1)))
       '@types/dom-chromium-ai':
         specifier: 0.0.17
         version: 0.0.17
@@ -466,8 +466,8 @@ packages:
       react:
         optional: true
 
-  '@extport/wxt@0.0.16':
-    resolution: {integrity: sha512-yG2Sjvk6wl0qPpIFxFwGuud16EzFkJxHC0n/psJFE8uTqbWNgawkAcvdpJwAXZUXUIGlWbIq9C9e9lcOM67jrg==}
+  '@extport/wxt@0.0.17':
+    resolution: {integrity: sha512-4nr412Qx3+TfIJRDMq2e3IKfKezEBorjCBYyADK39MBe134OJEBIar3Lzs9Oem+gcO8B5vNoiTcNc46rmSjxpQ==}
     engines: {node: '>=18'}
     peerDependencies:
       '@extport/sdk': '>=0.0.5'
@@ -2754,7 +2754,7 @@ snapshots:
     optionalDependencies:
       react: 19.3.1
 
-  '@extport/wxt@0.0.16(@extport/sdk@0.0.12(react@19.3.1))(wxt@0.21.5(rollup@4.57.1)(typescript@7.0.2)(vite@8.0.10(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.6.1)))':
+  '@extport/wxt@0.0.17(@extport/sdk@0.0.12(react@19.3.1))(wxt@0.21.5(rollup@4.57.1)(typescript@7.0.2)(vite@8.0.10(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.6.1)))':
     dependencies:
       wxt: 0.21.5(rollup@4.57.1)(typescript@7.0.2)(vite@8.0.10(@types/node@26.6.6)(esbuild@0.27.7)(jiti@2.6.1))
     optionalDependencies:
