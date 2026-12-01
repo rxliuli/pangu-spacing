@@ -20,7 +20,7 @@
 
 ## Safari
 
-- Keep `manifest.name` plain for Safari (see `wxt.config.ts`). It becomes the app name and its bundle paths.
+- `@extport/wxt` automatically resolves `__MSG_*__` `manifest.name`, registers `.lproj` bundles matching `public/_locales`, generates localized `InfoPlist.strings`, and installs the 36-language Safari setup guide.
 
 ## Tests
 

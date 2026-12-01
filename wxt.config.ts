@@ -1,6 +1,5 @@
 import { defineConfig, type UserManifest } from 'wxt'
 import tailwindcss from '@tailwindcss/vite'
-import { localizeSafariProject } from './lib/build/safari-i18n'
 
 export default defineConfig({
   modules: ['@wxt-dev/module-react', '@extport/wxt'],
@@ -70,10 +69,6 @@ export default defineConfig({
       manifest.author = 'rxliuli'
     }
     if (env.browser === 'safari') {
-      // The name becomes the generated app's name and bundle paths. Keep it
-      // plain (no dashes or subtitles, no __MSG__ lookup): under a long name
-      // Safari loaded none of the extension's resources.
-      manifest.name = 'Pangu Spacing'
       // Safari templates monochrome toolbar icons by alpha channel, so an opaque rounded-rect icon would render as a solid block; keep transparent silhouettes for Safari's action.
       manifest.action = {
         ...manifest.action,
@@ -88,22 +83,5 @@ export default defineConfig({
   },
   webExt: {
     disabled: true,
-  },
-  hooks: {
-    // Runs after @extport/wxt converts and writes the default English setup page
-    'build:done': async (wxt) => {
-      if (wxt.config.browser !== 'safari' || process.platform !== 'darwin') {
-        return
-      }
-      const projectName = wxt.config.manifest.name
-      if (!projectName) return
-      const localized = await localizeSafariProject({
-        rootPath: wxt.config.root,
-        projectName,
-      })
-      if (localized) {
-        wxt.logger.success('Localized Safari host app setup pages.')
-      }
-    },
   },
 })
