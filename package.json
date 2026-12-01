@@ -3,7 +3,7 @@
   "description": "Unofficial cross-browser extension for paranoid text spacing, built on pangu.js",
   "private": true,
   "license": "GPL-3.0",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "type": "module",
   "scripts": {
     "dev": "wxt",
@@ -39,7 +39,7 @@
     "urlpattern-polyfill": "^10.1.0"
   },
   "devDependencies": {
-    "@extport/wxt": "^0.0.17",
+    "@extport/wxt": "^0.0.18",
     "@types/dom-chromium-ai": "0.0.17",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
