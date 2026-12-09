@@ -39,7 +39,7 @@
     "urlpattern-polyfill": "^10.1.0"
   },
   "devDependencies": {
-    "@extport/wxt": "^0.0.19",
+    "@extport/wxt": "^0.0.20",
     "@types/dom-chromium-ai": "0.0.17",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
